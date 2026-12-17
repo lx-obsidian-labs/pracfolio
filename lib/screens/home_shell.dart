@@ -221,7 +221,12 @@ class _AddActivitySheetState extends State<_AddActivitySheet> {
   Future<void> _submit() async {
     if (!_formKey.currentState!.validate()) return;
     final duration = (int.parse(_hours.text) * 60) + int.parse(_minutes.text);
-    if (duration <= 0) return;
+    if (duration <= 0) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Enter a duration greater than zero.')),
+      );
+      return;
+    }
     setState(() => _saving = true);
     final now = DateTime.now();
     final entry = ActivityEntry(
