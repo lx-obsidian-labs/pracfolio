@@ -19,6 +19,10 @@ Pracfolio is an offline-first Android practical-work portfolio for TVET learners
 5. PDF report export and JSON backup/restore.
 6. Local-data export and deletion controls.
 
+## Current implementation status
+
+The first source milestone is committed: Flutter app shell, LX dark theme, SQLite activity persistence, add/delete activity flow, dashboard metrics, category totals and an initial model test. Learner profile editing, evidence attachments, PDF export, JSON backup/restore and final Android packaging remain to be implemented and tested. Do not treat this milestone as a release-ready app.
+
 ## Technology
 Flutter / Dart, SQLite local persistence, app-private evidence storage and locally generated PDF reports. Android is the first and only target for the MVP.
 
